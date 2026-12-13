@@ -1,0 +1,324 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #111311;
+    color: #fff;
+}
+
+header {
+    background: #151715;
+    padding: 22px 8%;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar h2, footer h2 {
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.navbar h2 span, footer span {
+    color: #a2b89a;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar ul a {
+    text-decoration: none;
+    color: #ddd;
+    font-size: 13px;
+}
+
+.navbar ul a:hover {
+    color: #a2b89a;
+}
+
+.nav-btn {
+    text-decoration: none;
+    color: #111;
+    background: #a2b89a;
+    padding: 12px 22px;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(90deg, #111311 20%, rgba(17,19,17,.85) 55%, rgba(17,19,17,.35)),
+    url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600') center/cover;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.subtitle {
+    color: #a2b89a;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 76px);
+    line-height: 1.05;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: #a2b89a;
+}
+
+.description {
+    color: #ccc;
+    margin: 25px 0 35px;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #a2b89a;
+    color: #111;
+    text-decoration: none;
+    padding: 16px 27px;
+    font-weight: 700;
+    font-size: 13px;
+    border-radius: 3px;
+    transition: .3s;
+}
+
+.main-btn:hover, .nav-btn:hover {
+    background: #c2d4bb;
+    transform: translateY(-3px);
+}
+
+.about {
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-image {
+    flex: 1;
+    min-height: 350px;
+    background: url('https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=900') center/cover;
+    border-radius: 4px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2, .plans h2, .contact h2 {
+    font-size: 34px;
+    line-height: 1.3;
+    margin-bottom: 22px;
+}
+
+.about-content > p:not(.subtitle) {
+    color: #aaa;
+    line-height: 1.9;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.text-btn {
+    color: #a2b89a;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.plans {
+    background: #181b18;
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.plans-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.plan-card {
+    background: #222622;
+    padding: 35px 25px;
+    width: 310px;
+    border: 1px solid #343934;
+    border-radius: 4px;
+    transition: .3s;
+}
+
+.plan-card:hover {
+    transform: translateY(-7px);
+}
+
+.featured {
+    border: 1px solid #a2b89a;
+}
+
+.plan-card h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.plan-card h4 {
+    font-size: 29px;
+    margin-bottom: 25px;
+}
+
+.plan-card h4 span {
+    font-size: 12px;
+    color: #aaa;
+}
+
+.plan-card p {
+    color: #bbb;
+    font-size: 13px;
+    margin: 17px 0;
+}
+
+.plan-card a {
+    display: block;
+    margin-top: 30px;
+    padding: 14px;
+    background: #a2b89a;
+    color: #111;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 3px;
+}
+
+.contact {
+    padding: 100px 10%;
+    text-align: center;
+}
+
+.contact p:not(.subtitle) {
+    color: #aaa;
+    margin: 20px 0 30px;
+    font-size: 14px;
+}
+
+footer {
+    background: #0b0d0b;
+    padding: 35px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    font-size: 11px;
+    color: #888;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    background: #a2b89a;
+    color: #111;
+    text-decoration: none;
+    padding: 14px 20px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    z-index: 10;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 20px 5%;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 17px;
+    }
+
+    .navbar ul a {
+        font-size: 11px;
+    }
+
+    .nav-btn {
+        font-size: 11px;
+        padding: 10px 14px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 7%;
+    }
+
+    .about {
+        flex-direction: column;
+        padding: 70px 7%;
+        gap: 35px;
+    }
+
+    .about-image {
+        width: 100%;
+        min-height: 260px;
+    }
+
+    .plans {
+        padding: 70px 6%;
+    }
+
+    .plans-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .plan-card {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .contact {
+        padding: 75px 7%;
+    }
+
+    .contact h2 {
+        font-size: 27px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
